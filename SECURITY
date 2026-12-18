@@ -1,0 +1,22 @@
+# Security Policy
+
+## Supported Versions
+
+| Version | Supported          |
+| ------- | ------------------ |
+| v4.5.5589.x   | :white_check_mark: |
+| < v4.5.5589   | :x:                |
+
+## Security Architecture & Enterprise Compliance
+
+* **No Telemetry or Cloud Dependencies:** All scripts and installers run entirely locally with zero outbound network traffic, making them suitable for air-gapped Windows Server and Hyper-V environments.
+* **Auditable Codebase:** Every `.ps1` and `.sh` script is plain-text and open for inspection by internal InfoSec teams.
+* **Privilege Requirements:** Local Administrator / `sudo` rights are needed solely to check VSS writer health, query Hyper-V VM states, and parse local backup logs.
+* **Binary Verification:** Compare the SHA256 hash of any `.msi` release asset against the published checksums before execution.
+
+## Reporting a Vulnerability
+
+Please do not post security vulnerabilities in public GitHub Issues:
+1. Open a private advisory under the **Security** tab of this repository.
+2. Include details of the vulnerability, affected Windows Server/BackupChain versions, and steps to reproduce.
+3. We aim to respond to all security reports within 48 hours.
